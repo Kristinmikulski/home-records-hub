@@ -16,7 +16,7 @@
 | Test | Seven automated tests cover date, status, search, validation, sort, and summary behavior. A browser smoke check added a sample record and attachment, searched, refreshed, and deleted the sample. | Done |
 | Review | Reviewed local-only storage, warranty status boundaries, safe text rendering, and the responsive layout. Documented known limitations. | Done |
 | Document | Added setup, usage, privacy, scope, project plan, and this evidence pack. | Done |
-| Ship | Published the source as a public GitHub repository. The app runs locally with the setup steps in README. | Done |
+| Ship | Published the source in a public GitHub repository and deployed the app as a live static site. | Done |
 | Automate | GitHub Actions runs `npm test` on pushes and pull requests; the first push workflow passed. | Done |
 
 ## Capabilities
@@ -45,6 +45,7 @@ Automated and browser smoke check results:
 ## Shipping record
 
 - Public GitHub repository: https://github.com/Kristinmikulski/home-records-hub
+- Live project: https://holistic-drip-2h93ece.shipstatic.com/
 - Runnable release: clone the repository, then run `npm start` with Node.js 20 or newer.
 - GitHub Actions: Tests workflow run 3 passed.
 - Project archive: `outputs/home-records-hub-release.zip` in the local workspace.
