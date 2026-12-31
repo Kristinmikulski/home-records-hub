@@ -49,4 +49,4 @@ When an appliance breaks or a home repair needs follow-up, people may have to se
 
 ## Shipping status
 
-The source, tests, docs, and CI workflow are published in the public repository. The project runs locally with `npm start`; a live hosted app is optional for this local-first tool.
+The source, tests, docs, and CI workflow are published in the public repository. The live app is at https://holistic-drip-2h93ece.shipstatic.com/ and can also run locally with `npm start`.
