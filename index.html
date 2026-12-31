@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f3">
+  <meta name="description" content="Keep appliance manuals, home warranties, and repair details together in one private home records hub.">
+  <title>Home Records Hub</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="src/core.js"></script>
+  <script defer src="src/app.js"></script>
+</head>
+<body>
+  <main class="wrap">
+    <header class="intro">
+      <div class="eyebrow">Home info, in one place</div>
+      <h1>Home Records Hub</h1>
+      <p>Find the appliance manual, check a warranty, or remember who fixed the roof. Keep the details together before you need them.</p>
+    </header>
+
+    <section class="stats" aria-label="Home records summary">
+      <div class="stat"><b id="total">0</b><span>saved records</span></div>
+      <div class="stat"><b id="active">0</b><span>warranties active</span></div>
+      <div class="stat"><b id="soon">0</b><span>expire within 90 days</span></div>
+    </section>
+
+    <div class="layout">
+      <section class="card">
+        <h2>Add a home record</h2>
+        <p class="hint">Appliances, systems, renovations, repairs, and warranties.</p>
+        <form id="record-form">
+          <div class="fieldrow"><label for="name">Name</label><input class="field" id="name" maxlength="100" required placeholder="Kitchen roof replacement"></div>
+          <div class="fieldrow"><label for="kind">Record type</label><select class="field" id="kind"><option>Appliance</option><option>Home system</option><option>Repair</option><option>Renovation</option><option>Warranty</option><option>Other</option></select></div>
+          <div class="two">
+            <div class="fieldrow"><label for="brand">Brand / contractor</label><input class="field" id="brand" maxlength="100" placeholder="Acme Roofing"></div>
+            <div class="fieldrow"><label for="model">Model / job details</label><input class="field" id="model" maxlength="100" placeholder="Model or scope"></div>
+          </div>
+          <div class="two">
+            <div class="fieldrow"><label for="date">Purchase / work date</label><input class="field" id="date" type="date"></div>
+            <div class="fieldrow"><label for="warranty">Warranty ends</label><input class="field" id="warranty" type="date"></div>
+          </div>
+          <div class="fieldrow"><label for="notes">Notes</label><textarea class="field" id="notes" rows="3" maxlength="500" placeholder="Service contact, what was fixed, coverage details…"></textarea></div>
+          <div class="fieldrow"><label for="file">Attach manual, invoice, or warranty document</label><input class="field" id="file" type="file" accept=".pdf,.txt,.jpg,.jpeg,.png,.webp,.doc,.docx"><p class="filehint">Saved in this browser on this device.</p></div>
+          <button class="primary" type="submit">Save home record</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="listhead"><h2>Your records</h2><input class="field search" id="search" placeholder="Search records…" aria-label="Search records"></div>
+        <div id="list" aria-live="polite"></div>
+      </section>
+    </div>
+    <p class="foot">Records and attachments stay in this browser on this device. Clearing browser data may remove them.</p>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
