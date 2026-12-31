@@ -49,4 +49,4 @@ When an appliance breaks or a home repair needs follow-up, people may have to se
 
 ## Shipping status
 
-The working source, tests, docs, and CI workflow are being prepared locally. Public repository creation and public deployment are the final shipping actions and will be done after the user reviews the concrete result.
+The source, tests, docs, and CI workflow are published in the public repository. The project runs locally with `npm start`; a live hosted app is optional for this local-first tool.
