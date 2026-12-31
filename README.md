@@ -2,6 +2,8 @@
 
 Home Records Hub is a small, private-by-default dashboard for the home details people often need to hunt down: appliance manuals, model information, warranties, contractor details, and repair notes.
 
+**Live demo:** https://holistic-drip-2h93ece.shipstatic.com/
+
 ## Use it
 
 1. Download or clone this repository.
