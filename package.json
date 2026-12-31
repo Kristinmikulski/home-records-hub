@@ -1,0 +1,9 @@
+{
+  "name": "home-records-hub",
+  "version": "1.0.0",
+  "description": "A private-by-default home appliance, warranty, and repair records dashboard.",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test"
+  }
+}
