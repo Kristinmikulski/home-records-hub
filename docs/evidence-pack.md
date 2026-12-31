@@ -2,7 +2,8 @@
 
 **Project:** Home Records Hub  
 **Project started:** 2026-12-31  
-**Workshop date:** Not recorded here; confirm the exact submission deadline from your workshop date.  
+**Workshop date:** December 1, 2026 (tentative)  
+**Submission deadline:** January 1, 2027, if the workshop date was December 1.  
 **Project window:** Complete and submit within one month of the workshop date.
 
 ## Lifecycle evidence
