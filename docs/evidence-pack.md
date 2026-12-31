@@ -15,8 +15,8 @@
 | Test | Seven automated tests cover date, status, search, validation, sort, and summary behavior. A browser smoke check added a sample record and attachment, searched, refreshed, and deleted the sample. | Done |
 | Review | Reviewed local-only storage, warranty status boundaries, safe text rendering, and the responsive layout. Documented known limitations. | Done |
 | Document | Added setup, usage, privacy, scope, project plan, and this evidence pack. | Done |
-| Ship | Publish a new public GitHub repository and a live static deployment or runnable release. | Pending user review |
-| Automate | GitHub Actions runs `npm test` on pushes and pull requests. | Prepared; verify after repository is public |
+| Ship | Published the source as a public GitHub repository. The app runs locally with the setup steps in README. | Done |
+| Automate | GitHub Actions runs `npm test` on pushes and pull requests; the first push workflow passed. | Done |
 
 ## Capabilities
 
@@ -43,7 +43,8 @@ Automated and browser smoke check results:
 
 ## Shipping record
 
-- Public GitHub repository: _pending_
-- Live URL or runnable release: _pending_
-- Final commit: _pending_
-- Submission date: _pending_
+- Public GitHub repository: https://github.com/Kristinmikulski/home-records-hub
+- Runnable release: clone the repository, then run `npm start` with Node.js 20 or newer.
+- GitHub Actions: Tests workflow run 3 passed.
+- Project archive: `outputs/home-records-hub-release.zip` in the local workspace.
+- Submission date: _to fill in_
